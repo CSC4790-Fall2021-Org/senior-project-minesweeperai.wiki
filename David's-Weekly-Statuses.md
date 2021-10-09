@@ -45,3 +45,7 @@ With a 16x16 array in python, what I need to do now is make a system to determin
 This is where I ran into my main problem of the week. Remember when I mentioned 0s and 9s? Well they are both gray, the same RGB value in the middle of the cell. This is a little annoying, because they mean different things in the board and I am not able to just look at the middle to determine which is which. However, by moving a few pixels to the right and analyzing a pixel on that side, I can determine the difference. The cells that are unknown have a darker gray on that side to give them a 3D, out of the page look, while the 0 tiles don't as they are pressed in. I think by putting in an "if" statement in here to make the differences, I would be sacrificing a little bit of the time, but at this point I'm not sure how else to differentiate them.
 
 I plan on implementing the loops necessary to traverse the whole board next week to always update what I am seeing. Again, I think time will be a little slow because I am looking at the entire board instead of just the outside edges where the relevant information is, but that is a problem for a later date. 
+
+## 10.8.2021
+
+Unfortunately, I was unable to work on the project this week due to having midterms in all of my other classes. For the sprint review I plan to have multiple boards prepared for the program to read in, and then represent as a 2D array.
