@@ -49,3 +49,11 @@ I plan on implementing the loops necessary to traverse the whole board next week
 ## 10.8.2021
 
 Unfortunately, I was unable to work on the project this week due to having midterms in all of my other classes. For the sprint review I plan to have multiple boards prepared for the program to read in, and then represent as a 2D array.
+
+## 10.22.2021
+
+So this week, I presented my updated status to the class regarding my minesweeper project. I really wanted to highlight to ability for my program to be able to recognize the differences in spots from just the RGB values. Before my presentation, I ran my program and spit out a perfect 2D array in python that represented the board up to that point. Unfortunately, when I tried to run it on a different board, the program didn't return the right values. I think that this is because I scrolled a little bit, which messed up the pixels that the RGBs were supposed to be matched to. Hopefully I still demonstrated the ability of my program to read in an entire board of minesweeper and return relevant values.
+
+A valid criticism of my program was that some of the values returned 8 and 9 instead of the actual values that they would've represented, e.g. flags or unknown spaces. I had this mapped out in this way so that the viewers of my sprint review would be able to see the values in a concise way (only one number per space). In terms of how the computer sees it, it wouldn't matter, but in terms of how a human would view the 2D array, it would look a lot cleaner with one number per space. In the future, I can change this so that the program also recognizes the unlikely chance that a higher number appears, without compromising the ability for the computer to recognize flags and bombs as well.
+
+All in all, I think the sprint was valuable in continuing my project. I was able to show that my program could not only recognize spaces by RGB value, but also put that information into something useful to work off of later. There is a way for the computer to press the space bar already implemented in my file, and I think that if I was able to work that into making the basic moves (like space-barring a space if it is a guaranteed mine, or clearing out spaces using the space-bar), is a good goal to shoot for when thinking about sprint 3.
