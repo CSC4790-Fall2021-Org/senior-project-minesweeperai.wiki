@@ -57,3 +57,12 @@ So this week, I presented my updated status to the class regarding my minesweepe
 A valid criticism of my program was that some of the values returned 8 and 9 instead of the actual values that they would've represented, e.g. flags or unknown spaces. I had this mapped out in this way so that the viewers of my sprint review would be able to see the values in a concise way (only one number per space). In terms of how the computer sees it, it wouldn't matter, but in terms of how a human would view the 2D array, it would look a lot cleaner with one number per space. In the future, I can change this so that the program also recognizes the unlikely chance that a higher number appears, without compromising the ability for the computer to recognize flags and bombs as well.
 
 All in all, I think the sprint was valuable in continuing my project. I was able to show that my program could not only recognize spaces by RGB value, but also put that information into something useful to work off of later. There is a way for the computer to press the space bar already implemented in my file, and I think that if I was able to work that into making the basic moves (like space-barring a space if it is a guaranteed mine, or clearing out spaces using the space-bar), is a good goal to shoot for when thinking about sprint 3.
+
+## 10.29.2021
+
+This week was a little more exploratory in nature. I’m still struggling with the scrolling issue, where the code runs fine but analyzes slightly incorrect pixels, coming out with weird values. It might just have to be something that I live with and get a little more careful in the future to make sure that everything is working fine.
+
+As far as the manual override that I’m trying to put in, things are still a little to be determined. I tried out a few different methods that might work, but as of right now I haven’t settled on anything. Some of the things I tried didn’t work at all, and some of them made my code do all sorts of wacky things that definitely weren’t what I was looking for.
+
+I also did implement basic commands to press the space bar, and that’s working fine as of right now. If I can make it so it’ll do the simple guaranteed mine in spaces for sprint 3 that would be huge. Just that simple act might even be enough to solve the simplest puzzles on the website, which would be a lot of fun to witness.
+
