@@ -66,3 +66,6 @@ As far as the manual override that I’m trying to put in, things are still a li
 
 I also did implement basic commands to press the space bar, and that’s working fine as of right now. If I can make it so it’ll do the simple guaranteed mine in spaces for sprint 3 that would be huge. Just that simple act might even be enough to solve the simplest puzzles on the website, which would be a lot of fun to witness.
 
+## 11.06.2021
+
+I've had a couple of brutal weekends in a row, but this weekend cleared up a lot, so I'll have a lot of time to iron things out before sprint 3. This is particularly great because my spacebar method is still pretty buggy. The whole thing is slightly finicky, so I'm just trying to make sure that I can get everything charted correctly before things take off too much, which can be a little frustrating. But when things are working correctly, it still shows the potential that had me interested in this project in the first place. I just have to keep grinding away before sprint 3, but I think it'll be good and have everything I want in it! Big weekend incoming.
